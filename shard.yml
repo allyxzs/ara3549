@@ -1,0 +1,10 @@
+name: ara3549
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Landscape Photography Practice Coach — plans a gentle practice routine for landscape frames: sessions, frames, review time and a 4-week goal (ARA 3549, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3549:
+    main: src/main.cr
